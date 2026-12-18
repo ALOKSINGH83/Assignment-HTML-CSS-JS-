@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 2</title>
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .coll-name {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        img {
+            height: 70px;
+            width: 70px;
+            border-radius: 100%;
+            margin: 20px;
+        }
+
+        .locate {
+            align-self: center;
+            margin-left: 200px;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .options {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        .about, .department, .faq, .contact {
+            margin: 30px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        select {
+            border: none;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="coll-name">
+            <img src="logo.jpeg" alt="College logo">
+            <h1>DR AMBEDKAR INSTITUTE OF TECHNOLOGY FOR DIVYANGJAN, KANPUR</h1>
+            <article class="locate"><a href="https://www.google.com/maps/place/Dr.+Ambedkar+Institute+of+Technology+for+Handicapped,+Kanpur-Jhansi+Highway,+Keshavpuram,+Kanpur,+Uttar+Pradesh+208024/@26.5027192,80.2744997,17z/data=!4m15!1m8!3m7!1s0x399c3829d4b2c73b:0xd7a11142612a89ea!2sDr.+Ambedkar+Institute+of+Technology+for+Handicapped,+Kanpur-Jhansi+Highway,+Keshavpuram,+Kanpur,+Uttar+Pradesh+208024!3b1!8m2!3d26.5022328!4d80.2770811!16s%2Fg%2F11c3q2q_bw!3m5!1s0x399c3829d4b2c73b:0xd7a11142612a89ea!8m2!3d26.5022328!4d80.2770811!16s%2Fg%2F11c3q2q_bw?entry=ttu&g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D">FIND &#128205;</a></article>
+        </div>
+    </header>
+    <nav>
+        <div class="options">
+            <div class="about">
+                <a href="">ABOUT</a>
+            </div>
+            <div class="departments">
+                <select>
+                    <option type="select" style="text-align: center;">DEPARTMENT</option>
+                    <option><a href="">COMPUTER SCIENCE AND ENGINEERING</a></option>
+                    <option><a href="">ELECTRICAL ENGINEERING</a></option>
+                    <option><a href="">CHEMICAL ENGINEERING</a></option>
+                </select>
+            </div>
+            <div class="faq">
+                <a href="">FAQ's</a>
+            </div>
+            <div class="contact">
+                <a href="">CONTACT</a>
+            </div>
+        </div>
+    </nav>
+</body>
+</html>
