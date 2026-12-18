@@ -4,8 +4,13 @@
     <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Assignment 2</title>
     <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             font-family: 'Courier New', Courier, monospace;
+            margin: 20px;
         }
 
         .coll-name {
@@ -14,7 +19,7 @@
             align-items: center;
         }
 
-        img {
+        .logo-img {
             height: 70px;
             width: 70px;
             border-radius: 100%;
@@ -49,12 +54,38 @@
             border: none;
             font-size: 14px;
         }
+
+        .content {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            margin-top: 30px;;
+        }
+
+        .cse, .ece, .ch {
+            margin-top: 40px;
+        }
+
+        img {
+            height: 300px;
+            width: 250px;
+        }
+
+        figure {
+            margin: 30px;
+            margin-top: 0px;
+        }
+
+        #faq, #contact {
+            margin-top: 50px;
+            font-size: 24px;
+        }
     </style>
 </head>
 <body>
     <header>
         <div class="coll-name">
-            <img src="logo.jpeg" alt="College logo">
+            <img src="logo.jpeg" alt="College logo" class="logo-img">
             <h1>DR AMBEDKAR INSTITUTE OF TECHNOLOGY FOR DIVYANGJAN, KANPUR</h1>
             <article class="locate"><a href="https://www.google.com/maps/place/Dr.+Ambedkar+Institute+of+Technology+for+Handicapped,+Kanpur-Jhansi+Highway,+Keshavpuram,+Kanpur,+Uttar+Pradesh+208024/@26.5027192,80.2744997,17z/data=!4m15!1m8!3m7!1s0x399c3829d4b2c73b:0xd7a11142612a89ea!2sDr.+Ambedkar+Institute+of+Technology+for+Handicapped,+Kanpur-Jhansi+Highway,+Keshavpuram,+Kanpur,+Uttar+Pradesh+208024!3b1!8m2!3d26.5022328!4d80.2770811!16s%2Fg%2F11c3q2q_bw!3m5!1s0x399c3829d4b2c73b:0xd7a11142612a89ea!8m2!3d26.5022328!4d80.2770811!16s%2Fg%2F11c3q2q_bw?entry=ttu&g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D">FIND &#128205;</a></article>
         </div>
@@ -62,23 +93,109 @@
     <nav>
         <div class="options">
             <div class="about">
-                <a href="">ABOUT</a>
+                <a href="#about">ABOUT</a>
             </div>
             <div class="departments">
                 <select>
                     <option type="select" style="text-align: center;">DEPARTMENT</option>
-                    <option><a href="">COMPUTER SCIENCE AND ENGINEERING</a></option>
-                    <option><a href="">ELECTRICAL ENGINEERING</a></option>
-                    <option><a href="">CHEMICAL ENGINEERING</a></option>
+                    <option><a href="#cse">COMPUTER SCIENCE AND ENGINEERING</a></option>
+                    <option><a href="#ece">ELECTRICAL ENGINEERING</a></option>
+                    <option><a href="#ch">CHEMICAL ENGINEERING</a></option>
                 </select>
             </div>
             <div class="faq">
-                <a href="">FAQ's</a>
+                <a href="#faq">FAQ's</a>
             </div>
             <div class="contact">
-                <a href="">CONTACT</a>
+                <a href="#contact">CONTACT</a>
             </div>
         </div>
     </nav>
+    <br><br>
+    <main>
+        <section>
+            <div id="about">
+                <h2>ABOUT AITD</h2>
+                <p>Dr. Ambedkar Institute of Technology for Divyangjan (A.I.T.D.) was established in 1997 at Kanpur, (U.P., India) by Government of Uttar Pradesh under World Bank assisted project through Technical Education Program. A.I.T.D. is imparting technical education to students through undergraduate (B.Tech.) and Diploma level courses. The entire facility is barrier free and committed to global vision, where normal and disabled students study together. The Undergraduate level course is open for both (normal and disabled) where as the diploma level course is exclusively for physically disabled.</p>
+            </div>
+        </section>
+        <br><hr><br>
+        <section>
+            <div class="depart-container">
+                <h2>DEPARTMENT</h2>
+                <div class="cse" id="cse">
+                    <h3>COMPUTER SCIENCE AND ENGINEERING</h3>
+                    <div class="content cse">
+                        <p style="align-self: start;  padding: 50px;">Computer science and engineering (CSE) is an academic subject comprising approaches of computer science and computer engineering. There is no clear division in computing between science and engineering, just like in the field of materials science and engineering. However, some classes are historically more related to computer science (e.g. data structures and algorithms), and other to computer engineering (e.g. computer architecture). Some universities and institutions in India (like IITs) have academic departments named as Department of CSE. CSE is also a term often used in Europe to translate the name of technical or engineering informatics academic programs. It is offered in both undergraduate as well postgraduate with specializations.</p>
+                        <figure>
+                            <img src="cse.jpeg" alt="CSE">
+                            <figcaption>Computer programming, an essential component of CSE</figcaption>
+                        </figure>
+                    </div>
+                </div>
+                <div class="ece" id="ece">
+                    <h3>ELECTRICAL ENGINEERING</h3>
+                    <div class="content ece">
+                        <p style="align-self: start; padding: 50px;">Electrical engineering is an engineering discipline concerned with the study, design, and application of equipment, devices, and systems that use electricity, electronics, and electromagnetism. It emerged as an identifiable occupation in the latter half of the 19th century after the commercialization of the electric telegraph, the telephone, and electrical power generation, distribution, and use.
+                        <br>Electrical engineering encompasses many different fields, including computer engineering, systems engineering, power engineering, telecommunications, radio-frequency engineering, signal processing, instrumentation, control engineering, photovoltaic cells, electronics, and optics and photonics. Many of these disciplines overlap with other engineering branches, spanning a huge number of specializations including hardware engineering, power electronics, electromagnetics and waves, microwave engineering, nanotechnology, electrochemistry, renewable energies, mechatronics/control, and electrical materials science.[a] Machine learning and computer science techniques are also further studied due to being historically developed as fields of electrical engineering.</p>
+                        <figure>
+                            <img src="ece.jpg" alt="ECE">
+                            <figcaption>Belgian electrical engineers inspecting the rotor of a 40,000 kilowatt turbine of the General Electric Company in New York City</figcaption>
+                        </figure>
+                    </div>
+                </div>
+                <div class="ch" id="ch">
+                    <h3>CHEMICAL ENGINEERING</h3>
+                    <div class="content ch">
+                        <p style="align-self: start; padding: 50px;">Chemical engineering is an engineering field which deals with the study of the operation and design of chemical plants as well as methods of improving production. Chemical engineers develop economical commercial processes to convert raw materials into useful products. Chemical engineering uses principles of chemistry, physics, mathematics, biology, and economics to efficiently use, produce, design, transport and transform energy and materials. The work of chemical engineers can range from the utilization of nanotechnology and nanomaterials in the laboratory to large-scale industrial processes that convert chemicals, raw materials, living cells, microorganisms, and energy into useful forms and products. Chemical engineers are involved in many aspects of plant design and operation, including safety and hazard assessments, process design and analysis, modeling, control engineering, chemical reaction engineering, nuclear engineering, biological engineering, construction specification, and operating instructions.</p>
+                        <figure>
+                            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Colonne_distillazione.jpg/500px-Colonne_distillazione.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="CH">
+                            <figcaption>Chemical engineers design, construct, and operate process plants, such as these fractionating columns.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <br><hr><br>
+        <section>
+            <div class="faqs" id="faq">
+                <h2>Frequently Asked Question</h2>
+                <div class="ques">
+                    <ol type="1">
+                        <li><details>
+                            <summary>What Improvements Are Needed to Make Electric Vehicles a Broader Reality?</summary>
+                            If you’re aspiring for a career in automotive vehicle systems engineering, the challenges are pretty clear. Creative and elegant engineering solutions are needed to:
+                            >> Reduce vehicle costs through more efficient manufacturing
+                            >> Improve range through better batteries and control systems
+                            >> Reduce charge times via better batteries and charging technologies
+                            >> Increase the number of easily-accessible and consumer-friendly charging stations
+                            >> Improve the overall electrical grid robustness and general infrastructure
+                        </details></li>
+                        <li><details>
+                            <summary>The debugging process</summary>
+                            Debugging is not guessing. It is a process of forming a hypothesis about where the bug is, gathering evidence, and narrowing the search until the cause is certain. Programmers who guess — changing things at random until the program stops crashing — take longer, introduce new bugs, and do not learn anything. Programmers who follow a systematic process find bugs faster, even in code they have never seen before.
+                        </details></li>
+                        <li>
+                            <details>
+                                <summary>Where do chemical engineers work?</summary>
+                                In India and globally, roles span petrochemicals, refining, fertilizers, specialty chemicals, pharmaceuticals, food and beverage, water/effluent treatment, batteries/materials, and HSE (health, safety, and environment). Common titles include process engineer, production/operations engineer, project engineer, R&D engineer, and HSE officer.
+                            </details>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+    </main>
+    <br><hr><br>
+    <footer style="text-align: center;">
+        <div class="contacts" id="contact">
+                <h2>Contact Me</h2><br>
+                <input placeholder="Enter your thoughts">
+                <br><br>
+                <input placeholder="Enter your e-mail">
+                <br><br>
+                <button>Submit</button>
+        </div>
+    </footer>
 </body>
 </html>
