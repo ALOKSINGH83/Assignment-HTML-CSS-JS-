@@ -56,25 +56,16 @@ a {
 select {
     opacity: 0;
     font-size: 0;
+    border: none;
 }
 
-/* .fa-duotone {
-    opacity: 0;
-    font-size: 0;
-} */
 
 @media (max-width: 700px) {
-    /* .fa-duotone {
-        opacity: 1;
-        font-size: 2rem;
-        margin-left: 0.5rem;
-    } */
 
     select {
         opacity: 1;
         font-family: 'Courier New', Courier, monospace;
         font-size: 1.25rem;
-        border: none;
         margin-left: 2rem;
         font-weight: 900;
     }
@@ -98,6 +89,10 @@ select {
     .fa-brands {
         font-size: 0;
         opacity: 0;
+    }
+
+    select {
+        margin-left: 0;
     }
 
     #log {
