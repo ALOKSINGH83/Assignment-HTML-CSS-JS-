@@ -1,0 +1,332 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    border-bottom: 0.1rem solid black;
+    padding-left: min(1rem, 1.5%);
+    padding-right: min(1rem, 1.5%);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+}
+
+.logo p {
+    margin: 0;
+    font-family: "Edu VIC WA NT Hand", cursive;
+    font-weight: 900;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    padding-left: 0;
+    font-family: "Cagliostro", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.nav-links i {
+    display: none;
+    font-size: 1.5rem;
+    margin: 0.5rem;
+}
+
+.nav-links p {
+    display: none;
+}
+
+.dropdown-settings {
+    display: none;
+    list-style: none;
+    font-weight: 500;
+    padding: 0.25rem;
+    border: 0.075rem solid black;
+    border-radius: 1rem;
+}
+
+.dropdown-settings li {
+    border-bottom: 0.05rem solid black;
+    border-radius: 0.2rem;
+    padding: 0.2rem;
+    margin: 0.2rem;
+}
+
+.drop-two:hover ~ .dropdown-settings {
+    display: block;
+    position: absolute;
+    top: 4.1rem;
+}
+
+.dropdown-services {
+    display: none;
+    list-style: none;
+    font-weight: 500;
+    padding: 0.2rem;
+    border: 0.075rem solid black;
+    border-radius: 1rem;
+}
+
+.dropdown-services li {
+    border-bottom: 0.05rem solid black;
+    border-radius: 0.2rem;
+    padding: 0.2rem;
+    margin: 0.2rem;
+}
+
+.drop-one:hover ~ .dropdown-services {
+    display: block;
+    position: absolute;
+    top: 4.1rem;
+}
+
+.login button {
+    font-family: "Cagliostro", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    border: 0.08rem solid black;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    margin: 0.3rem;
+}
+
+.login p {
+    display: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.hamburg-menu {
+    display: none;
+}
+
+.menu {
+    border: 0.1rem solid black;
+    border-radius: 1rem;
+    padding: 0.25;
+    font-family: "Cagliostro", sans-serif;
+}
+
+.menu ul i {
+    margin: 0.35rem;
+}
+
+.menu .outer-list {
+    list-style: none;
+    padding: 0.5rem;
+    margin: 0;
+}
+
+.menu .outer-list li {
+    padding: 0.25rem;
+    margin: 0.25rem;
+    border-top: 0.075rem solid black;
+    border-radius: 1rem;
+    list-style: none;
+}
+
+.menu .inner-list li {
+    border-top: 0;
+}
+
+.heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 0.5rem 0 0.5rem;
+    border-bottom: 0.1rem solid black;
+}
+
+.heading p {
+    margin: 0.5rem;
+}
+
+.fa-bars, .fa-xmark {
+    font-size: 1.5rem;
+}
+
+@media (max-width: 800px) {
+    .landing-page {
+        display: grid;
+        grid-template-columns: 4rem auto;
+    }
+
+    nav {
+        padding: 0.5rem;
+        flex-direction: column;
+        width: 3rem;
+        border-right: 0.1rem solid black;
+        border-bottom: 0;
+    }
+
+    .logo i {
+        font-size: 2rem;
+        padding-bottom: 0.5rem;
+        border-bottom: 0.05rem solid black;
+    }
+
+    .logo p {
+        display: none;
+    }
+
+    .logo i:hover + p {
+        display: block;
+        position: absolute;
+        left: 4.25rem;
+        top: 0.25rem;
+        border: 0.05rem solid black;
+        border-radius: 0.75rem;
+        padding: 0.25rem;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        list-style: none;
+        padding-left: 0;
+    }
+
+    .nav-links i {
+        display: block;
+    }
+
+    .p-home, .p-about, .p-product, .p-services, .p-settings {
+    display: none;
+    }
+
+    .i-home:hover + p {
+        display: block;
+        position: absolute;
+        left: 4.25rem;
+        top: 5rem;
+        border: 0.05rem solid black;
+        border-radius: 0.75rem;
+        padding: 0.5rem;
+    }
+
+    .i-about:hover + p {
+        display: block;
+        position: absolute;
+        left: 4.25rem;
+        top: 9.5rem;
+        border: 0.05rem solid black;
+        border-radius: 0.75rem;
+        padding: 0.5rem;
+    }
+
+    .i-services:hover + p {
+        display: block;
+        position: absolute;
+        left: 4.25rem;
+        top: 14rem;
+        border: 0.05rem solid black;
+        border-radius: 0.75rem;
+        padding: 0.5rem;
+    }
+
+    .i-product:hover + p {
+        display: block;
+        position: absolute;
+        left: 4.25rem;
+        top: 18.5rem;
+        border: 0.05rem solid black;
+        border-radius: 0.75rem;
+        padding: 0.5rem;
+    }
+
+    .i-settings:hover + p {
+        display: block;
+        position: absolute;
+        left: 4.25rem;
+        top: 23rem;
+        border: 0.05rem solid black;
+        border-radius: 0.75rem;
+        padding: 0.5rem;
+    }
+
+    .btn-login:hover + p {
+        display: block;
+        position: absolute;
+        left: 4.25rem;
+        top: 28.75rem;
+        border: 0.05rem solid black;
+        border-radius: 0.75rem;
+        padding: 0.5rem;
+    }
+
+    .login button a {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .landing-page {
+        grid-template-rows: 3rem auto;
+        grid-template-columns: none;
+    }
+
+    nav {
+        flex-direction: row;
+        width: 96.7%;
+        /* justify-content: space-between; */
+        border-bottom: 0.1rem solid black;
+        border-right: 0;
+    }
+
+    .logo p {
+        display: block;
+        padding-left: 0.25rem;
+        font-size: 1.5rem;
+    }
+
+    .logo i {
+        padding-bottom: 0;
+        border-bottom: 0;
+        font-size: 1.5rem;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .login {
+        display: none;
+    }
+
+    .hamburg-menu {
+        display: block;
+    }
+
+    .fa-bars {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    #hamburg-menu {
+        display: none;
+    }
+
+    #hamburg-menu:checked + .menu {
+        display: block;
+        position: absolute;
+        top: 0;
+        right: 0;
+        background-color: blueviolet;
+    }
+}
