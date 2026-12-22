@@ -1,0 +1,123 @@
+* {
+    font-family: cursive;
+}
+
+h1 {
+    text-align: center;
+    font-size: clamp(3rem 5vh 6rem);
+}
+
+.container p {
+    text-align: center;
+    font-size: clamp(1rem 1.5vh 2.5rem);
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-row: 1fr;
+    gap: 3rem;
+}
+
+
+/* Card one starts here */
+.grid-container h1, .grid-container p {
+    text-align: start;
+}
+
+.card-one {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border: 0.1rem solid black;
+    border-radius: 2rem;
+    padding: 0.5rem 2rem 0.5rem 2rem;
+}
+
+.card-one button {
+    font-size: 80%;
+    margin: 0 30% 0 0;
+    padding: 0.25rem 0rem 0.25rem 0rem;
+}
+
+.feature-one  p {
+    text-align: left;
+}
+/* Card one ends here  */
+
+/* Card two starts here */
+.grid-container h1, .grid-container p {
+    text-align: start;
+}
+
+.card-two {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border: 0.1rem solid black;
+    border-radius: 2rem;
+    padding: 0.5rem 2rem 0.5rem 2rem;
+}
+
+.card-two button {
+    font-size: 80%;
+    margin: 0 30% 0 0;
+    padding: 0.25rem 0rem 0.25rem 0rem;
+}
+
+.feature-two  p {
+    text-align: left;
+}
+
+.price-two {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+/* Card two ends here  */
+
+/* Card three starts here */
+.grid-container h1, .grid-container p {
+    text-align: start;
+}
+
+.card-three {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: 0.5rem;
+    border: 0.1rem solid black;
+    border-radius: 2rem;
+    padding: 0.5rem 2rem 0.5rem 2rem;
+}
+
+.card-three button {
+    font-size: 80%;
+    margin: 0 30% 0 0;
+    padding: 0.25rem 0rem 0.25rem 0rem;
+}
+
+.feature-three  p {
+    text-align: left;
+}
+
+.price-three {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+/* Card three ends here  */
+
+@media (max-width: 800px) {
+    .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+    /* grid-template-rows: repeat(2, 1fr); */
+    }
+}
+
+@media (max-width: 500px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+        /* grid-template-rows: repeat(3, 1fr); */
+    }
+}
