@@ -12,7 +12,7 @@ body {
 
 .aside-i-hamburg {
     display: none;
-    background-color: rgb(154, 149, 139);;
+    background-color: rgb(154, 149, 139);
 }
 
 nav {
@@ -279,7 +279,6 @@ a {
     /* Setting style on navbar structure */
     .aside-i-hamburg {
         display: block;
-        grid-column: 1/ 2;
     }
 
     nav {
