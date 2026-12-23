@@ -1,6 +1,18 @@
 body {
     margin: 0;
     padding: 0;
+    font-family: "Cagliostro", sans-serif;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: auto 1fr 1fr;
+    gap: 0.5rem;
+}
+
+.aside-i-hamburg {
+    display: none;
+    background-color: rgb(154, 149, 139);;
 }
 
 nav {
@@ -8,6 +20,7 @@ nav {
     justify-content: space-between;
     align-items: center;
     gap: 2rem;
+    grid-column: 1/ 4;
     background-color: rgb(154, 149, 139);
     border-bottom: 0.1rem solid black;
     padding-left: min(1rem, 1.5%);
@@ -102,7 +115,7 @@ a {
     border: 0.1rem solid black;
     border-radius: 1rem;
     padding: 0.25;
-    height: 100vh;
+    height: 100%;
     font-family: "Cagliostro", sans-serif;
     z-index: 5;
 }
@@ -151,16 +164,11 @@ a {
 
 /* Setting up contact links on menu bar */
 
-.con-links{
-    position: absolute;
-    bottom: 1rem;
-    padding: 0rem 1rem 0rem 1rem;
-}
 .con-links ul {
     display: flex;
     justify-content: center;
     list-style: none;
-    padding-left: 1.5rem;
+    padding-left: 0rem;
 }
 
 /* Hamburg menu visibility and styling */
@@ -169,31 +177,41 @@ a {
 }
 
 .fa-bars {
-    display: block;
+    display: none;
+}
+
+.fa-xmark {
+    display: none;
 }
 
 .menu {
-    display: none;
+    display: block;
+    background-color: rgb(207, 179, 107);
 }
 
 #hamburg-menu {
     display: none;
 }
 
-#hamburg-menu:checked + .menu {
-    display: block;
-    position: absolute;
-    top: 3.18rem;
-    left: 0;
-    background-color: rgb(207, 179, 107);
+.aside-icon {
+    display: none;
+}
+
+.aside-btn-login {
+    background-color: rgb(138, 119, 72);
+    border: 0.1rem solid black;
+    border-radius: 1rem;
+    padding: 0.25rem 0.25rem 0.25rem 0.5rem;
+    margin: 1rem;
+    font-weight: 700;
 }
 
 @media (max-width: 805px) {
 
     /* Brand logo and icon styling */
     .logo i {
-        display: none;
-        /* font-size: 2rem; */
+        display: block;
+        font-size: 2rem;
     }
 
     .logo p {
@@ -218,14 +236,58 @@ a {
     .nav-links li:hover .dropdown-settings {
         display: none;
     }
+
+    #hamburg-menu:checked + .menu {
+        display: block;
+        position: absolute;
+        top: 3.18rem;
+        left: 0;
+        background-color: rgb(207, 179, 107);
+    }
+
+    .fa-xmark {
+        display: block;
+    }
+
+    .aside-icon .fa-bars {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .aside-icon {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 0.5rem;
+        margin: 0.25rem;
+        font-size: 1.5rem;
+    }
+
 }
 
 
 @media (max-width: 530px) {
+    .grid {
+        display: grid;
+        grid-template-columns: auto 1fr 1fr;
+        gap: 1rem;
+    }
+
     /* Setting style on navbar structure */
+    .aside-i-hamburg {
+        display: block;
+        grid-column: 1/ 2;
+    }
+
     nav {
-        justify-content: flex-start;
+        grid-column: 2/ 4;
+        justify-content: center;
         border-bottom: 0.1rem solid black;
+        border-left: 0.1rem solid black;
+        padding-left: 0.5rem;
         border-right: 0;
     }
 
@@ -248,14 +310,30 @@ a {
         display: none;
     }
 
-    /* Login button styling */
+    /* Login visibility */
     .login {
         display: none;
     }
 
     /* Hamburg menu styling */
     #hamburg-menu:checked + .menu {
-        top: 2.65rem;
+        top: 2.8rem;
         left: 0;
+    }
+
+    .aside-icon {
+        display: none;
+    }
+
+    .aside-i-hamburg {
+        grid-column: 1/ 2;
+    }
+
+    #aside-hamburg i {
+        display: block;
+        font-size: 1.5rem;
+        border-bottom: 0.1rem solid black;
+        border-right: 0.1rem solid black;
+        padding: 0.6rem;
     }
 }
