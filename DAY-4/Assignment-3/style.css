@@ -6,7 +6,8 @@ body {
 
 .grid {
     display: grid;
-    grid-template-columns: auto 1fr 1fr;
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: auto auto 1fr auto;
     gap: 0.5rem;
 }
 
@@ -21,10 +22,20 @@ nav {
     align-items: center;
     gap: 2rem;
     grid-column: 1/ 4;
+    grid-row: 1/ 2;
     background-color: rgb(154, 149, 139);
     border-bottom: 0.1rem solid black;
     padding-left: min(1rem, 1.5%);
     padding-right: min(1rem, 1.5%);
+}
+
+aside {
+    grid-row: 2/ 4;
+}
+
+main {
+    grid-row: 3/ 4;
+    grid-column: 2/ 3;
 }
 
 .logo {
@@ -116,8 +127,8 @@ a {
     border-radius: 1rem;
     padding: 0.25;
     height: 100%;
+    width: 230px;
     font-family: "Cagliostro", sans-serif;
-    z-index: 5;
 }
 
 .menu i {
@@ -206,6 +217,104 @@ a {
     font-weight: 700;
 }
 
+/* Greeting box styling */
+.greeting {
+    grid-column: 2/ 3;
+    grid-row: 2/ 3;
+}
+
+.greeting h2 {
+    margin: 0.25rem;
+    font-size: clamp(1.25rem, 2vw, 2.5rem);
+}
+
+.greeting p {
+    margin: 0.25rem;
+}
+
+.history {
+    grid-column: 3/4;
+    grid-row: 2/ 3;
+}
+
+.greet-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.greet-links input {
+    border-radius: 0.5rem;
+    padding: 0.15rem;
+    margin: 0.5rem;
+}
+
+.greet-links button {
+    border-radius: 0.5rem;
+    padding: 0.25rem;
+    margin: 0.5rem;
+}
+
+/* Main content styling */
+
+/* Dashboard styling */
+.dashboard-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-rows: repeat(auto-fit, minmax(3rem, 1fr));
+    gap: 0.5rem;
+}
+
+.dashboard-heading {
+    font-weight: 800;
+    margin-left: 0.25rem;
+}
+
+.d-c-one,
+.d-c-two,
+.d-c-three,
+.d-c-four,
+.d-c-five,
+.d-c-six {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* flex-wrap: wrap; */
+    margin: 0.25rem;
+    border: 0.05rem solid black;
+    padding: 0.5rem;
+    border-radius: 1rem;
+}
+
+.dashboard-content h4 {
+    font-size: clamp(1rem, 1.5vw, 2rem);
+    margin: 0rem 0rem 0rem 0.75rem;
+}
+
+.dashboard-content h5 {
+    font-size: clamp(0.9rem, 0.9vw, 1.5rem);
+    margin: 0.25rem 0.5rem 0.25rem 0.5rem;
+}
+
+.dashboard-content p {
+    display: inline;
+    margin: 0rem 1rem 0.25rem 0.5rem;
+}
+
+.dashboard-content h6 {
+    margin: 0;
+    display: inline;
+}
+
+.dashboard-content img{
+    height: 4rem;
+    width: 5rem;
+}
+
 @media (max-width: 805px) {
 
     /* Brand logo and icon styling */
@@ -272,9 +381,10 @@ a {
 @media (max-width: 530px) {
     .grid {
         display: grid;
-        grid-template-columns: auto 1fr 1fr;
-        gap: 1rem;
+        grid-template-columns: auto 1fr;
+        grid-row: auto;
     }
+
 
     /* Setting style on navbar structure */
     .aside-i-hamburg {
@@ -282,7 +392,7 @@ a {
     }
 
     nav {
-        grid-column: 2/ 4;
+        grid-column: 2/ 3;
         justify-content: center;
         border-bottom: 0.1rem solid black;
         border-left: 0.1rem solid black;
@@ -335,4 +445,32 @@ a {
         border-right: 0.1rem solid black;
         padding: 0.6rem;
     }
+
+    /* Main content styling */
+    main {
+        grid-row: 4/ 5;
+        grid-column: 1/ 3;
+        margin-left: 0.5rem;
+    }
+
+    /* Greeting section styling */
+    .greeting {
+        grid-column: 1/ 3;
+        grid-row: 2/ 3;
+        margin-left: 0.5rem;
+    }
+
+    .greet-links {
+        justify-content: flex-start;
+        margin-left: 1rem;
+    }
+
+    /* History section styling */
+    .history {
+        grid-column: 1/ 3;
+        grid-row: 3/ 4;
+    }
+
+    /* Dashboard section styling */
+    
 }
