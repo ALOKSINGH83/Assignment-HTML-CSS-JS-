@@ -262,6 +262,11 @@ a {
 /* Main content styling */
 
 /* Dashboard styling */
+.dashboard {
+    border: 0.1rem solid black;
+    border-radius: 1rem;
+}
+
 .dashboard-content {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -271,7 +276,7 @@ a {
 
 .dashboard-heading {
     font-weight: 800;
-    margin-left: 0.25rem;
+    margin: 0.5rem;
 }
 
 .d-c-one,
@@ -283,8 +288,7 @@ a {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    /* flex-wrap: wrap; */
-    margin: 0.25rem;
+    margin: 0.5rem;
     border: 0.05rem solid black;
     padding: 0.5rem;
     border-radius: 1rem;
