@@ -333,6 +333,7 @@ a {
 
 .main-analytics img {
     width: 100%;
+    height: auto;
 }
 
 .main-analytics h5 {
@@ -441,12 +442,19 @@ a {
     border-top: 0.05rem solid black;
 }
 
-.u-content p {
+.users-section table {
+    width: 100%;
+}
+
+.u-content td {
     margin: 0.5rem;
+    text-align: center;
+    border-bottom: 0.05rem solid black;
 }
 
 .u-content h4 {
     margin: 0;
+    border-bottom: 0.05rem solid black;
     padding: 0.25rem;
 }
 
